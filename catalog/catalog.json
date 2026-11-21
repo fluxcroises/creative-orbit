@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-21T17:59:02.648Z",
+  "generatedAt": "2026-11-21T18:33:43.203Z",
   "apps": [
     {
       "id": "afterdusk",
@@ -41,7 +41,7 @@
     {
       "id": "remanence",
       "name": "Remanence",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "color": "#b07cc6",
       "icon": "icons/remanence.png",
       "category": {
@@ -57,12 +57,12 @@
         "en": "Free and open-source video editor for glitch artists.\n\nEdit in a Vegas Pro style timeline or fast in the Cut workspace. Make shots bleed through the codec (keyframe removal, FFglitch), apply some thirty real-time glitch effects animated with keyframes, curves, tracked masks and modulators, break the sound with six audio effects. Export to ProRes, DNxHR, H.264, HEVC, AV1 or WebM: frames without effects keep the exact pixels of the source."
       },
       "homepage": "https://github.com/fluxcroises/remanence",
-      "releaseNotesUrl": "https://github.com/fluxcroises/remanence/releases/tag/v1.1.2",
+      "releaseNotesUrl": "https://github.com/fluxcroises/remanence/releases/tag/v1.2.0",
       "platforms": {
         "windows": {
-          "url": "https://github.com/fluxcroises/remanence/releases/download/v1.1.2/Remanence-1.1.2-installation.exe",
-          "sha256": "e4039229aaad9b82d8fc1cbb57633178580a7faca7101a86e859246d969760ad",
-          "size": 97646297,
+          "url": "https://github.com/fluxcroises/remanence/releases/download/v1.2.0/Remanence-1.2.0-installation.exe",
+          "sha256": "e1bc3547275a15c8bc6f676dd5042be31160017739070198705c7d9f1750e9b4",
+          "size": 97675707,
           "displayName": "Remanence",
           "installerArgs": [
             "/SILENT",
